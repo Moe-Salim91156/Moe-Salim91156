@@ -48,7 +48,9 @@ I value engineering fundamentals, practical problem-solving, and tools that make
   <img src="https://skillicons.dev/icons?i=gcp,aws&theme=dark" alt="Google Cloud and AWS" />
 </p>
 
-Also: **Modal**
+<p>
+  <img height="48" src="https://cdn.simpleicons.org/modal/white" alt="Modal" />
+</p>
 
 ### Backend & Frameworks
 
@@ -87,7 +89,7 @@ Also: **Modal**
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,vim,postman,windows,arch,debian,ubuntu&theme=dark" alt="Git, GitHub, GitLab, VS Code, Vim, Postman, Windows, Arch Linux, Debian and Ubuntu" />
-  <img height="48" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/cachyos.svg" alt="CachyOS" />
+  <img height="48" src="https://raw.githubusercontent.com/CachyOS/website/develop/src/assets/images/logo.svg" alt="CachyOS" />
 </p>
 
 ### Game Development
