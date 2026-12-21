@@ -44,7 +44,7 @@ I value engineering fundamentals, practical problem-solving, and tools that make
 
 ### Cloud Platforms
 
-<p valign="middle">
+<p>
   <img height="48" src="https://skillicons.dev/icons?i=gcp,aws&theme=dark" alt="Google Cloud and AWS" />
   <img height="48" width="48" src="https://cdn.simpleicons.org/modal/white" alt="Modal" title="Modal" />
 </p>
@@ -57,9 +57,9 @@ I value engineering fundamentals, practical problem-solving, and tools that make
 
 ### Databases & Search
 
-<p valign="middle">
+<p>
   <img height="48" src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis&theme=dark" alt="PostgreSQL, MySQL, SQLite, MongoDB and Redis" />
-  <img height="48" width="48" src="https://cdn.simpleicons.org/elasticsearch/005571" alt="Elasticsearch" title="Elasticsearch" />
+  <img height="48" width="48" src="https://cdn.simpleicons.org/elasticsearch/00BFB3" alt="Elasticsearch" title="Elasticsearch" />
 </p>
 
 ### Systems Programming & Debugging
@@ -67,24 +67,24 @@ I value engineering fundamentals, practical problem-solving, and tools that make
 <p valign="middle">
   <img height="48" src="https://skillicons.dev/icons?i=linux,vim&theme=dark" alt="Linux and Vim" />
   <img height="48" width="48" src="https://cdn.simpleicons.org/gnu/white" alt="GDB" title="GDB" />
-  <img height="48" src="https://img.shields.io/badge/Valgrind-242938?style=for-the-badge" alt="Valgrind" title="Valgrind" />
-  <img height="48" src="https://img.shields.io/badge/strace-242938?style=for-the-badge" alt="strace" title="strace" />
-  <img height="48" src="https://img.shields.io/badge/ltrace-242938?style=for-the-badge" alt="ltrace" title="ltrace" />
+  <img height="28" src="https://img.shields.io/badge/Valgrind-242938?style=for-the-badge" alt="Valgrind" title="Valgrind" />
+  <img height="28" src="https://img.shields.io/badge/strace-242938?style=for-the-badge" alt="strace" title="strace" />
+  <img height="28" src="https://img.shields.io/badge/ltrace-242938?style=for-the-badge" alt="ltrace" title="ltrace" />
 </p>
 
 ### AI & Automation
 
-<p valign="middle">
+<p>
   <img height="48" src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" />
   <img height="48" width="48" src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="Hugging Face" title="Hugging Face" />
   <img height="48" width="48" src="https://cdn.simpleicons.org/ollama/white" alt="Ollama" title="Ollama" />
   <img height="48" width="48" src="https://cdn.simpleicons.org/langchain/1C3C3C" alt="LangChain" title="LangChain" />
-  <img height="48" width="48" src="https://cdn.simpleicons.org/openai/white" alt="OpenAI" title="OpenAI" />
+  <img height="48" width="48" src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/openai.png" alt="OpenAI" title="OpenAI" />
 </p>
 
 ### Tools & Environment
 
-<p valign="middle">
+<p>
   <img height="48" src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,vim,postman,windows,arch,debian,ubuntu&theme=dark" alt="Git, GitHub, GitLab, VS Code, Vim, Postman, Windows, Arch Linux, Debian and Ubuntu" />
   <img height="48" width="48" src="https://raw.githubusercontent.com/CachyOS/website/develop/src/assets/images/logo.svg" alt="CachyOS" title="CachyOS" />
 </p>
