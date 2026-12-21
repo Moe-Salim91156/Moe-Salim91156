@@ -62,7 +62,7 @@ I value engineering fundamentals, practical problem-solving, and tools that make
 
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis&theme=dark" alt="PostgreSQL, MySQL, SQLite, MongoDB and Redis" />
-  <img width="60" height="60" src="https://cdn.simpleicons.org/elasticsearch/00A9E5" alt="Elasticsearch" style="background-color:#282c3b; padding:10px; border-radius:12px; box-sizing:border-box;" />
+  <img width="60" height="60" src="https://cdn.brandkit.superlabs.co/assets/elastic.co/f602ddacafcf30579801.svg" alt="Elasticsearch" style="background-color:#282c3b; padding:5px; border-radius:12px; box-sizing:border-box;" />
 </p>
 
 ### Systems Programming & Debugging
@@ -88,7 +88,7 @@ I value engineering fundamentals, practical problem-solving, and tools that make
 ### Tools & Environment
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vim,postman,windows,arch,debian,ubuntu&theme=dark" alt="Git, GitHub, GitLab, VS Code, Vim, Postman, Windows, Arch Linux, Debian and Ubuntu" />
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,vim,postman,windows,arch,debian,ubuntu&theme=dark" alt="Git, GitHub, GitLab, VS Code, Vim, Postman, Windows, Arch Linux, Debian and Ubuntu" />
   <img height="48" src="https://raw.githubusercontent.com/CachyOS/website/develop/src/assets/images/logo.svg" alt="CachyOS" />
 </p>
 
