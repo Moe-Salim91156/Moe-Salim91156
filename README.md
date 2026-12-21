@@ -44,12 +44,9 @@ I value engineering fundamentals, practical problem-solving, and tools that make
 
 ### Cloud Platforms
 
-<p>
-  <img src="https://skillicons.dev/icons?i=gcp,aws&theme=dark" alt="Google Cloud and AWS" />
-</p>
-
-<p>
-  <img height="48" src="https://cdn.simpleicons.org/modal/white" alt="Modal" />
+<p valign="middle">
+  <img height="48" src="https://skillicons.dev/icons?i=gcp,aws&theme=dark" alt="Google Cloud and AWS" />
+  <img height="48" width="48" src="https://cdn.simpleicons.org/modal/white" alt="Modal" title="Modal" />
 </p>
 
 ### Backend & Frameworks
@@ -60,36 +57,36 @@ I value engineering fundamentals, practical problem-solving, and tools that make
 
 ### Databases & Search
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis&theme=dark" alt="PostgreSQL, MySQL, SQLite, MongoDB and Redis" />
-  <img width="60" height="60" src="https://cdn.brandkit.superlabs.co/assets/elastic.co/f602ddacafcf30579801.svg" alt="Elasticsearch" style="background-color:#282c3b; padding:5px; border-radius:12px; box-sizing:border-box;" />
+<p valign="middle">
+  <img height="48" src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis&theme=dark" alt="PostgreSQL, MySQL, SQLite, MongoDB and Redis" />
+  <img height="48" width="48" src="https://cdn.simpleicons.org/elasticsearch/005571" alt="Elasticsearch" title="Elasticsearch" />
 </p>
 
 ### Systems Programming & Debugging
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,vim&theme=dark" alt="Linux and Vim" />
-  <img src="https://img.shields.io/badge/GDB-000000?style=for-the-badge&logo=gnu&logoColor=white" alt="GDB" />
-  <img src="https://img.shields.io/badge/Valgrind-000000?style=for-the-badge" alt="Valgrind" />
-  <img src="https://img.shields.io/badge/strace-000000?style=for-the-badge" alt="strace" />
-  <img src="https://img.shields.io/badge/ltrace-000000?style=for-the-badge" alt="ltrace" />
+<p valign="middle">
+  <img height="48" src="https://skillicons.dev/icons?i=linux,vim&theme=dark" alt="Linux and Vim" />
+  <img height="48" width="48" src="https://cdn.simpleicons.org/gnu/white" alt="GDB" title="GDB" />
+  <img height="48" src="https://img.shields.io/badge/Valgrind-242938?style=for-the-badge" alt="Valgrind" title="Valgrind" />
+  <img height="48" src="https://img.shields.io/badge/strace-242938?style=for-the-badge" alt="strace" title="strace" />
+  <img height="48" src="https://img.shields.io/badge/ltrace-242938?style=for-the-badge" alt="ltrace" title="ltrace" />
 </p>
 
 ### AI & Automation
 
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge" alt="Ollama" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+<p valign="middle">
+  <img height="48" src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" />
+  <img height="48" width="48" src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="Hugging Face" title="Hugging Face" />
+  <img height="48" width="48" src="https://cdn.simpleicons.org/ollama/white" alt="Ollama" title="Ollama" />
+  <img height="48" width="48" src="https://cdn.simpleicons.org/langchain/1C3C3C" alt="LangChain" title="LangChain" />
+  <img height="48" width="48" src="https://cdn.simpleicons.org/openai/white" alt="OpenAI" title="OpenAI" />
 </p>
 
 ### Tools & Environment
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,vim,postman,windows,arch,debian,ubuntu&theme=dark" alt="Git, GitHub, GitLab, VS Code, Vim, Postman, Windows, Arch Linux, Debian and Ubuntu" />
-  <img height="48" src="https://raw.githubusercontent.com/CachyOS/website/develop/src/assets/images/logo.svg" alt="CachyOS" />
+<p valign="middle">
+  <img height="48" src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,vim,postman,windows,arch,debian,ubuntu&theme=dark" alt="Git, GitHub, GitLab, VS Code, Vim, Postman, Windows, Arch Linux, Debian and Ubuntu" />
+  <img height="48" width="48" src="https://raw.githubusercontent.com/CachyOS/website/develop/src/assets/images/logo.svg" alt="CachyOS" title="CachyOS" />
 </p>
 
 ### Game Development
