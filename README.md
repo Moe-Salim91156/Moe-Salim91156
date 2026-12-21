@@ -62,7 +62,7 @@ I value engineering fundamentals, practical problem-solving, and tools that make
 
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis&theme=dark" alt="PostgreSQL, MySQL, SQLite, MongoDB and Redis" />
-  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch" />
+  <img width="60" height="60" src="https://cdn.simpleicons.org/elasticsearch/00A9E5" alt="Elasticsearch" style="background-color:#282c3b; padding:10px; border-radius:12px; box-sizing:border-box;" />
 </p>
 
 ### Systems Programming & Debugging
